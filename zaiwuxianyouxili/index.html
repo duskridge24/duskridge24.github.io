@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在无限游戏里挨c通关_无限流生存攻略_副本组队新手推荐</title>
+<meta name="description" content="在无限游戏里挨c通关是最硬核的无限流生存策略，本页提供副本规则解读、组队配置、新手生存指南与通关要点，帮助玩家高存活率完成每一次挑战。">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "在无限游戏里挨c通关",
+  "alternateName": "无限游戏生存攻略站",
+  "description": "在无限游戏里挨c通关主题站点，专注无限流副本规则、生存策略与组队配置。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#2f3a8f;
+  --brand-light:#4d5fd6;
+  --accent:#e0533f;
+  --accent-soft:#ffd9d2;
+  --ink:#1b2033;
+  --ink-soft:#4a5168;
+  --line:#dfe3f0;
+  --bg:#f5f6fb;
+  --card:#ffffff;
+  --ok:#1f8f6c;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(31,42,99,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--accent-soft);color:var(--ink);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.05rem;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.mark{
+  width:32px;height:32px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;font-size:.85rem;
+}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+}
+.nav a:hover,.nav a:focus-visible{background:#e8ebfa;color:var(--brand);text-decoration:none;}
+.toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:.9rem;color:var(--brand);cursor:pointer;
+}
+.hero{
+  background:
+    radial-gradient(1100px 460px at 88% -10%,rgba(77,95,214,.20),transparent),
+    radial-gradient(800px 380px at 5% 110%,rgba(224,83,63,.16),transparent),
+    linear-gradient(180deg,#ffffff,#eef0fb);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;}
+.tagline{
+  display:inline-block;font-size:.82rem;letter-spacing:.12em;color:var(--brand);
+  background:#e6e9fb;border-radius:999px;padding:.28rem .9rem;margin-bottom:.9rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-light);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1rem;border:1px solid var(--line);
+}
+.hero-card figure{margin:0;}
+.hero-card figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .3rem 0;border-top:1px dashed var(--line);margin-top:.7rem;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:2rem;}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--brand);}
+.stat small{color:var(--ink-soft);font-size:.82rem;}
+section.block{padding:clamp(2rem,5vw,3.6rem) 0;}
+section.block.alt{background:#fff;border-block:1px solid var(--line);}
+.sec-head{max-width:780px;margin-bottom:1.6rem;}
+.sec-head p{font-size:1rem;}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem;}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(31,42,99,.05);transition:.22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d0f2;}
+.card h3{color:var(--brand);}
+.card p{margin-bottom:.5rem;font-size:.95rem;}
+.badge{
+  display:inline-block;font-size:.75rem;padding:.16rem .6rem;border-radius:999px;
+  background:#e6e9fb;color:var(--brand);margin-bottom:.6rem;
+}
+.badge.warn{background:var(--accent-soft);color:#a3321f;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.36rem .95rem;font-size:.86rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem;}
+.search-row input{
+  flex:1 1 220px;padding:.66rem .9rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand);outline:2px solid #c9d2f8;}
+.empty{font-size:.9rem;color:var(--accent);display:none;margin-top:.6rem;}
+.empty.show{display:block;}
+.article-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;}
+.article-card{display:flex;flex-direction:column;}
+.article-card figure{margin:0 0 .8rem;border-radius:10px;overflow:hidden;}
+.article-meta{font-size:.78rem;color:#7a819b;display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:.4rem;}
+.act-row{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .7rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.on-like{background:var(--accent-soft);border-color:#f0a99c;color:#a3321f;}
+.act.on-save{background:#dff3ec;border-color:#8fd0bb;color:var(--ok);}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#f2f4fd;}
+.faq-q .ic{color:var(--brand);transition:transform .2s;}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.95rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{display:block;}
+.timeline{display:grid;gap:1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:12px;padding:1rem 1.2rem;counter-increment:step;
+}
+.step h3::before{
+  content:"0" counter(step) " · ";color:var(--accent);font-size:.95rem;font-weight:700;
+}
+.quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  font-size:1rem;color:var(--ink);position:relative;
+}
+.quote::before{content:"“";font-size:3rem;color:var(--brand-light);line-height:1;display:block;}
+.quote cite{display:block;margin-top:.7rem;font-size:.85rem;color:#7a819b;font-style:normal;}
+table.cmp{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:.92rem;}
+table.cmp th,table.cmp td{padding:.75rem .9rem;border-bottom:1px solid var(--line);text-align:left;}
+table.cmp th{background:#eef1fd;color:var(--brand);font-weight:700;}
+table.cmp tr:last-child td{border-bottom:0;}
+.table-scroll{overflow-x:auto;}
+footer.site{background:#1b2033;color:#c9cfe3;padding:clamp(2rem,5vw,3rem) 0 1.2rem;}
+footer.site h3{color:#fff;font-size:1.05rem;}
+footer.site a{color:#aeb8dd;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.6rem;}
+.foot-bottom{border-top:1px solid #2c3350;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8891b0;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1b2033;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.totop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{background:var(--brand-light);}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.15rem;}
+  .nav a{padding:.65rem .6rem;font-size:1rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .logo{font-size:.98rem;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  .btn{padding:.65rem 1.1rem;font-size:.9rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="mark">∞</span>在无限游戏里挨c通关</div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#rules">副本规则</a></li>
+        <li><a href="#roles">职业配置</a></li>
+        <li><a href="#articles">生存笔记</a></li>
+        <li><a href="#route">通关流程</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tagline">无限流生存专题 · 更新于 2026 年 12 月</span>
+      <h1>在无限游戏里挨c通关</h1>
+      <p class="lead">所谓“在无限游戏里挨c通关”，指的是一套以高压力副本为舞台的生存策略：玩家在规则、代价与倒计时之间反复取舍，用最少的资源消耗换来稳定存活。本页围绕副本机制解读、职业与队伍配置、新手容错方案与完整通关流程展开，帮助你把每一次“挨c”都变成可控的风险管理。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#rules">查看副本规则</a>
+        <a class="btn btn-ghost" href="#route">进入通关流程</a>
+      </div>
+      <div class="stats" aria-label="主题数据概览">
+        <div class="stat"><b>7</b><small>核心副本类型</small></div>
+        <div class="stat"><b>12</b><small>职业组合方案</small></div>
+        <div class="stat"><b>86%</b><small>新手首通参考存活率</small></div>
+        <div class="stat"><b>24h</b><small>规则版本同步周期</small></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <figure>
+        <img src="https://picsum.photos/seed/infinitegame/760/540" alt="玩家在无限游戏副本中查看倒计时与规则面板的插画" width="760" height="540">
+        <figcaption>副本内的每一次选择都会被计入结算权重，稳定通关的前提是读懂规则而非硬拼属性。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="rules">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>副本规则：先读懂“挨c”的代价结构</h2>
+      <p>在无限游戏里挨c通关的第一层功夫，不是打输出，而是理解惩罚从哪来。系统通常把压力分散在三个变量上：时间、规则条款与队伍容错。三者任意一项失控，都会把“可控”变成“崩盘”。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <span class="badge">时间轴</span>
+        <h3>倒计时压缩与连锁惩罚</h3>
+        <p>多数副本在阶段切换时会缩短剩余倒计时，延迟触发会叠加额外代价。通关要点是提前两分钟完成关键交互，把富余时间留给意外事件，而不是卡在最后一秒赌判定。</p>
+      </article>
+      <article class="card">
+        <span class="badge">条款</span>
+        <h3>规则文本的隐藏优先级</h3>
+        <p>规则条目之间常存在优先级差异，先执行“禁止类”条款再处理“要求类”条款，能显著降低误判概率。阅读规则时建议标注高风险词，例如“立即”“一旦”“不得”，它们往往决定结算方向。</p>
+      </article>
+      <article class="card">
+        <span class="badge warn">容错</span>
+        <h3>队伍容错与替补方案</h3>
+        <p>一个能自保的四人队，通常比一个高输出但容错为零的队伍更适合高频副本。保留一名支援位和一个应急道具位，是提高在无限游戏里挨c通关成功率最实际的做法。</p>
+      </article>
+      <article class="card">
+        <span class="badge">环境</span>
+        <h3>场景交互的真实判定</h3>
+        <p>副本中的物件、天气与光影往往不是装饰。可交互物体的判定范围、触发顺序与冷却时间都会写入结算日志，行动前先观察一轮再动手，通常比盲目尝试更省代价。</p>
+      </article>
+      <article class="card">
+        <span class="badge">情报</span>
+        <h3>信息不对称是最大风险</h3>
+        <p>面对未知机制时，优先做低成本试探：派出一名成员执行无伤动作，记录反馈节奏。信息一旦明确，全队立刻切换成执行方案，避免在悬念中反复消耗资源。</p>
+      </article>
+      <article class="card">
+        <span class="badge warn">结算</span>
+        <h3>通关不等于收益最大化</h3>
+        <p>结算面板会按存活人数、规则遵守度与时间效率加权。追求“干净的通关”往往比追求“漂亮的输出”更划算，长期积累下来差距会在装备与道具池上体现。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="roles">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>职业配置：让挨c变成可控的消耗</h2>
+      <p>不同职业在无限游戏里的定位，本质上是风险分配方式。下面按承压、侦测、输出与支援四个方向整理常见配置，并给出适用场景，方便组队时快速对齐。</p>
+    </div>
+    <div class="table-scroll">
+      <table class="cmp">
+        <caption class="sr-only" style="position:absolute;left:-9999px;">常见职业配置与适用副本对照表</caption>
+        <thead>
+          <tr><th scope="col">定位</th><th scope="col">核心能力</th><th scope="col">适配副本</th><th scope="col">通关要点</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>承压位</td><td>高耐受、嘲讽与短时免疫</td><td>长期刷怪型、机关密集型</td><td>承压位出手顺序必须在第二轮之前，留出打断窗口</td></tr>
+          <tr><td>侦测位</td><td>规则解析、陷阱预判、信息共享</td><td>文字规则型、解谜型</td><td>每阶段先读全文本，再统一播报，减少重复踩坑</td></tr>
+          <tr><td>输出位</td><td>爆发伤害与破防</td><td>限时守卫型、首领型</td><td>把爆发窗口压在首领硬直期，避免无效输出</td></tr>
+          <tr><td>支援位</td><td>治疗、净化、位移与复活</td><td>多阶段连锁型</td><td>保留一次净化给阶段切换，防止机制叠加</td></tr>
+          <tr><td>机动位</td><td>短距瞬移、攀爬与运送</td><td>追逐型、地形限制型</td><td>机动位优先取关键道具，承压位不轻易离开站位</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid-2" style="margin-top:1.4rem;">
+      <article class="card">
+        <h3>新手常犯的三个配置错误</h3>
+        <p>第一，把全部资源堆在输出上，导致没有承压角色；第二，支援位缺少位移手段，在追逐阶段被落下；第三，忽视职业之间的冷却冲突，多个大招压在同一回合却无人打断机制。修正方向很简单：让每个位置至少承担一项不可替代的功能。</p>
+      </article>
+      <article class="card">
+        <h3>四人队的通用起手顺序</h3>
+        <p>侦测位先报规则要点，承压位站定关键路口，机动位完成一次道具确认，输出位最后进入攻击位置。这个顺序在多数副本里都能复用，能把在无限游戏里挨c通关的失误率压到较低水平。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="articles">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>生存笔记：可复用的通关经验</h2>
+      <p>以下笔记覆盖规则解读、队伍协作与道具选择，支持关键词筛选与即时搜索。点击卡片上的按钮可以点赞、收藏，状态会即时反馈并保存在当前页面。</p>
+    </div>
+    <div class="search-row">
+      <label for="searchInput" style="position:absolute;left:-9999px;">搜索生存笔记</label>
+      <input id="searchInput" type="search" placeholder="输入关键词，如：倒计时、支援位、道具" autocomplete="off">
+      <button class="btn btn-ghost" type="button" id="clearBtn">清空</button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="标签筛选">
+      <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+      <button class="chip" data-tag="规则" aria-pressed="false">规则</button>
+      <button class="chip" data-tag="组队" aria-pressed="false">组队</button>
+      <button class="chip" data-tag="道具" aria-pressed="false">道具</button>
+      <button class="chip" data-tag="心态" aria-pressed="false">心态</button>
+    </div>
+    <p class="empty" id="emptyTip">没有匹配的笔记，换一个关键词试试。</p>
+    <div class="article-list" id="articleList">
+      <article class="card article-card" data-tags="规则" data-text="倒计时 优先级 结算 规则 阅读 通关">
+        <figure><img src="https://picsum.photos/seed/infinite-rule/520/320" alt="玩家标注规则文本与倒计时提示的笔记截图" width="520" height="320" loading="lazy"></figure>
+        <div class="article-meta"><span>规则解读</span><span>2026-11-28</span></div>
+        <h3>三条高优先级规则，决定通关成败</h3>
+        <p>禁止类条款优先执行，倒计时提示出现后立刻停止无关交互，结算前的十分钟不要开启新机制。这三条在多数副本里适用，能明显减少无谓的扣分。</p>
+        <div class="act-row">
+          <button class="act like" type="button">♡ 赞 <span class="num">24</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="card article-card" data-tags="组队" data-text="四人队 支援位 承压位 协作 沟通">
+        <figure><img src="https://picsum.photos/seed/infinite-team/520/320" alt="四名玩家在副本入口处对齐站位的场景" width="520" height="320" loading="lazy"></figure>
+        <div class="article-meta"><span>组队协作</span><span>2026-11-21</span></div>
+        <h3>四人队沟通模板：三十秒说清站位</h3>
+        <p>开本前用三十秒确认三件事：谁承压、谁负责道具、谁报机制。把沟通成本压到最低，队伍在突发阶段才不会各自为战。</p>
+        <div class="act-row">
+          <button class="act like" type="button">♡ 赞 <span class="num">18</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="card article-card" data-tags="道具" data-text="应急道具 净化 位移 资源 留存">
+        <figure><img src="https://picsum.photos/seed/infinite-item/520/320" alt="副本道具栏中净化与位移类物品的排列界面" width="520" height="320" loading="lazy"></figure>
+        <div class="article-meta"><span>道具选择</span><span>2026-11-15</span></div>
+        <h3>应急道具别在开场用掉</h3>
+        <p>净化与位移类道具价值在阶段切换时才体现。开场省着用，把一次净化留到机制叠加的瞬间，往往能让整队顺利通关。</p>
+        <div class="act-row">
+          <button class="act like" type="button">♡ 赞 <span class="num">31</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="card article-card" data-tags="心态" data-text="连败 复盘 心态 记录 稳定性">
+        <figure><img src="https://picsum.photos/seed/infinite-mind/520/320" alt="玩家在复盘面板上记录失败原因的界面" width="520" height="320" loading="lazy"></figure>
+        <div class="article-meta"><span>复盘子心态</span><span>2026-11-09</span></div>
+        <h3>连败之后先复盘，再开下一本</h3>
+        <p>连续失败时最忌讳立刻重开。用五分钟写下失败节点与可改写动作，下一次开本时至少能避开同一处坑，稳定性的提升往往来自这里。</p>
+        <div class="act-row">
+          <button class="act like" type="button">♡ 赞 <span class="num">27</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="card article-card" data-tags="规则" data-text="解谜 文本 机制 试探 信息">
+        <figure><img src="https://picsum.photos/seed/infinite-text/520/320" alt="解谜型副本中文字规则与线索的对照画面" width="520" height="320" loading="lazy"></figure>
+        <div class="article-meta"><span>规则解读</span><span>2026-11-02</span></div>
+        <h3>解谜副本的低成本试探法</h3>
+        <p>先用一次无伤动作确认反馈节奏，再决定是否投入资源。试探的成本远低于试错失败后的连锁惩罚，这一点在长文本副本中尤其明显。</p>
+        <div class="act-row">
+          <button class="act like" type="button">♡ 赞 <span class="num">15</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="card article-card" data-tags="组队" data-text="替补 变阵 中途切换 容错">
+        <figure><img src="https://picsum.photos/seed/infinite-switch/520/320" alt="队伍中途调整职业位置与站位标记示意" width="520" height="320" loading="lazy"></figure>
+        <div class="article-meta"><span>变阵策略</span><span>2026-10-26</span></div>
+        <h3>中途变阵：让替补成为保险</h3>
+        <p>准备一名可切换的功能位，在机制变化时顶替受伤成员。变阵不需要华丽，只需要预先把装备与站位方案准备好，执行时才不慌乱。</p>
+        <div class="act-row">
+          <button class="act like" type="button">♡ 赞 <span class="num">21</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="route">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>通关流程：从进入副本到结算复盘</h2>
+      <p>把一次完整的在无限游戏里挨c通关拆成六个阶段，每一步都有明确的产出物。照着走，新手也能在第一次尝试中建立稳定的节奏感。</p>
+    </div>
+    <div class="timeline">
+      <div class="step">
+        <h3>情报收集</h3>
+        <p>开本前确认副本类型、人数限制与已知机制，记录三条最关键的规则条款。产出物是一份不超过十条的简报，供全队共享。</p>
+      </div>
+      <div class="step">
+        <h3>阵容确认</h3>
+        <p>按承压、侦测、输出、支援分配位置，并指定一名替补。此时同步约定报点用语，例如用“左二”代替模糊的方向描述。</p>
+      </div>
+      <div class="step">
+        <h3>开场试探</h3>
+        <p>用低成本动作确认场景判定与触发顺序，任何异常反馈都立刻播报。试探阶段不追求进度，只追求信息完整。</p>
+      </div>
+      <div class="step">
+        <h3>阶段推进</h3>
+        <p>把副本按机制变化切分为两到三段，每段结束统一补给与冷却。阶段目标是稳，不是快，避免在切换点前透支资源。</p>
+      </div>
+      <div class="step">
+        <h3>应急处理</h3>
+        <p>出现连锁惩罚时立即收缩行动：承压位稳住站位，支援位保留净化，输出位停止新增仇恨。先止损，再处理机制。</p>
+      </div>
+      <div class="step">
+        <h3>结算复盘</h3>
+        <p>结算后记录失败或成功的关键节点，补充到个人笔记。复盘写在纸上比记在脑子里可靠，下一次开本直接调用。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="voices">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>玩家声音：不同阶段的通关体会</h2>
+      <p>来自长期参与无限流副本的玩家记录，聚焦真实感受与可复用经验，不涉及任何机密机制。</p>
+    </div>
+    <div class="grid-3">
+      <blockquote class="quote">
+        <p>以前我总想着抢输出，进副本三分钟就被机制带走。后来老实站在承压位后面打配合，通关率一下子稳定了。</p>
+        <cite>—— 玩家 · 林砚，参与副本 120+ 场</cite>
+      </blockquote>
+      <blockquote class="quote">
+        <p>最有用的一条是“别在阶段切换前开新机制”。听起来简单，真正执行起来能少犯一半错误。</p>
+        <cite>—— 玩家 · 苏迟，四人队队长</cite>
+      </blockquote>
+      <blockquote class="quote">
+        <p>我把每次失败都记在手机备忘录里，两个月后再翻，发现踩的坑几乎是重复的。改掉三个习惯，通关顺了很多。</p>
+        <cite>—— 玩家 · 周见，新手进阶记录</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>常见疑问</h2>
+      <p>关于规则理解、队伍配置与心态管理的集中解答，点击问题即可展开。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">“挨c”到底指什么？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>它描述的是在高压力副本里被规则、代价与倒计时反复挤压的过程。理解这一点很重要：挨c不是失败，而是一种需要被管理的消耗，目标是在消耗中保持队伍完整。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">新手第一次进副本该带什么？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>优先带一次净化和一次位移，再补防御类道具。输出道具可以少带，因为新手的伤害收益通常低于生存收益，先活下来才有输出机会。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">队伍里没有人愿意承压怎么办？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>可以让机动位临时承担承压职责，但必须提前约定退出信号。更稳妥的做法是更换副本类型，选择对承压要求较低的推进型副本练习配合。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">规则文本太长，怎么快速抓重点？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>只圈出带时间副词和禁止词的句子，其余内容交给侦测位统一播报。抓重点的目标不是读完，而是找到会改变结算方向的那几条。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">连续失败会不会影响后续难度？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>一般不会直接提高难度，但失败记录会被计入结算权重。与其担心难度变化，不如把精力放在减少同类失误上，稳定性才是长期收益的来源。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>在无限游戏里挨c通关</h3>
+        <p>围绕无限流副本规则、队伍配置与通关流程的长期记录站点，内容持续更新，帮助玩家用更稳的方式完成每一次挑战。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <p><a href="#rules">副本规则</a><br><a href="#roles">职业配置</a><br><a href="#articles">生存笔记</a><br><a href="#route">通关流程</a></p>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <p>规则解读 · 组队配合 · 道具取舍 · 复盘方法 · 新手容错</p>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <p><button class="act" type="button" id="shareBtn">分享本页</button> <button class="act" type="button" id="copyBtn">复制链接</button></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 在无限游戏里挨c通关 · 内容仅供参考</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var num=likeBtn.querySelector('.num');
+      var on=likeBtn.classList.toggle('on-like');
+      var v=parseInt(num.textContent,10)+ (on?1:-1);
+      num.textContent=v;
+      likeBtn.firstChild.textContent=on?'♥ 已赞 ':'♡ 赞 ';
+      return;
+    }
+    var saveBtn=e.target.closest('.save');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('on-save');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#articleList .article-card');
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='全部';
+
+  function filter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'');
+      var text=((card.getAttribute('data-text')||'')+' '+card.textContent).toLowerCase();
+      var tagOk=(activeTag==='全部')||tags.indexOf(activeTag)>-1;
+      var kwOk=kw===''||text.indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyTip.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      activeTag=c.getAttribute('data-tag');
+      filter();
+    });
+  });
+  searchInput.addEventListener('input',filter);
+  document.getElementById('clearBtn').addEventListener('click',function(){
+    searchInput.value='';
+    filter();
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.querySelector('.ic').textContent=open?'＋':'＋';
+    });
+  });
+
+  /* 复制链接 / 分享 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      showToast('当前环境不支持自动复制');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('请复制地址栏链接分享给队友');
+    }
+  });
+
+  /* 回到顶部 */
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    totop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  totop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
